@@ -1,0 +1,6 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apk": "https://github.com/OOFee/notif-log/releases/download/v3/notif-log.apk",
+  "notes": "Self-updating app: Check for updates in System, installs over the air"
+}
