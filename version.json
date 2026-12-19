@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apk": "https://github.com/OOFee/notif-log/releases/download/v6/notif-log.apk",
-  "notes": "Name now starts with 'Me - '"
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apk": "https://github.com/OOFee/notif-log/releases/download/v7/notif-log.apk",
+  "notes": "Name back to plain."
 }
