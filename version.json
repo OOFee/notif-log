@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apk": "https://github.com/OOFee/notif-log/releases/download/v5/notif-log.apk",
-  "notes": "Update check now works on mobile data"
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apk": "https://github.com/OOFee/notif-log/releases/download/v6/notif-log.apk",
+  "notes": "Name now starts with 'Me - '"
 }
