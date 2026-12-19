@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apk": "https://github.com/OOFee/notif-log/releases/download/v3/notif-log.apk",
-  "notes": "Self-updating app: Check for updates in System, installs over the air"
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apk": "https://github.com/OOFee/notif-log/releases/download/v4/notif-log.apk",
+  "notes": "App name now starts with a dot so our apps are easy to spot"
 }
